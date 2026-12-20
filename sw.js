@@ -1,7 +1,7 @@
 // Service worker aplikacji „Dom 3D”: działanie offline i szybkie uruchamianie.
 // Strona (zaszyfrowana) – najpierw sieć, żeby każda publikacja była od razu widoczna; bez sieci – ostatnia zapisana.
 // three.js z CDN i ikony – z pamięci podręcznej (wersje w adresie są stałe).
-const VERSION = '20261220-2351';
+const VERSION = '20261221-0002';
 const CACHE = 'dom3d-' + VERSION;
 const CORE = ['./', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
